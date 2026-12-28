@@ -1,0 +1,63 @@
+filters:
+  and:
+    - file.ext == "md"
+    - or:
+        - and:
+            - file.inFolder("LLM Wiki/wiki/sources")
+            - note.type == "source"
+        - and:
+            - file.inFolder("LLM Wiki/wiki/concepts")
+            - note.type == "concept"
+        - and:
+            - file.inFolder("LLM Wiki/wiki/entities")
+            - note.type == "entity"
+views:
+  - type: table
+    name: Все карточки
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - updated
+      - tags
+      - sources
+  - type: table
+    name: Источники
+    filters:
+      and:
+        - note.type == "source"
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - updated
+      - tags
+      - sources
+  - type: table
+    name: Понятия
+    filters:
+      and:
+        - note.type == "concept"
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - updated
+      - tags
+      - sources
+  - type: table
+    name: Сущности
+    filters:
+      and:
+        - note.type == "entity"
+    order:
+      - file.name
+      - type
+      - status
+      - created
+      - updated
+      - tags
+      - sources

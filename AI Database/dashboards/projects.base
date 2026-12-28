@@ -1,0 +1,34 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("Second Brain/projects")
+    - '!(file.inFolder("Second Brain/projects/_template"))'
+    - file.basename == "overview"
+    - note.type == "project"
+formulas:
+  project: file.asLink(file.folder.split("/").reverse()[0])
+properties:
+  formula.project:
+    displayName: Проект
+views:
+  - type: table
+    name: Все проекты
+    order:
+      - formula.project
+      - status
+      - created
+      - updated
+      - tags
+      - repo_path
+  - type: table
+    name: Активные проекты
+    filters:
+      and:
+        - note.status == "active"
+    order:
+      - formula.project
+      - status
+      - created
+      - updated
+      - tags
+      - repo_path
