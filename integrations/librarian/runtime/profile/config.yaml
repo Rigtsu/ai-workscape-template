@@ -1,0 +1,24 @@
+_config_version: 61
+model:
+  provider: custom
+  default: qwen/qwen3.5-9b
+  base_url: http://127.0.0.1:1234/v1
+  context_length: 65536
+toolsets: []
+agent:
+  disabled_toolsets: [terminal_tools, browser, file, web, skills, delegation, code_execution, computer_use]
+security:
+  allow_lazy_installs: false
+plugins:
+  enabled: []
+  disabled: [google, hermes-mobile-app-connector, qqbot, weixin]
+  auto_update_check_hours: 0
+  auto_apply: false
+skills:
+  project_discovery: false
+  external_dirs: []
+  trusted_project_dirs: []
+memory:
+  memory_enabled: false
+  user_profile_enabled: false
+mcp_servers: {}

@@ -1,0 +1,21 @@
+# Source only. Runtime must be installed outside the vault.
+plugin/data.json
+runtime/jobs/
+runtime/pwsh*/
+runtime/profile/*
+!runtime/profile/config.yaml
+.env
+.env.*
+*.log
+*.db
+*.sqlite*
+*.py[cod]
+__pycache__/
+data.json
+auth.json
+credentials*.json
+local*.json
+local*.yaml
+*.key
+*.pem
+*.pfx

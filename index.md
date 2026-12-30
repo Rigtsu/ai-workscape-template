@@ -10,3 +10,5 @@
 - [[LLM Wiki/wiki/tag-reference|Свойства и теги]]
 - [[AI Database/search|Поиск и обратные ссылки]]
 - [[Analytics/project-registry|Необязательная аналитика]]
+- [[INTEGRATION_PLAN|Все 21 этап интеграции и статусы]]
+- [[integrations/librarian/README|Установка Librarian и Hermes]]
