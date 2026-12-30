@@ -4,3 +4,18 @@
 Second Brain/personal-notes/
 .env
 .env.*
+
+# Локальная конфигурация и рабочие данные
+.codex/*
+!.codex/agents/
+*.pem
+*.key
+*.p12
+*.pfx
+*.swp
+*.tmp
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+Analytics/workflow-events.jsonl

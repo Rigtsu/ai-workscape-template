@@ -1,0 +1,6 @@
+interface:
+  display_name: "Prompt Writer Subagent"
+  short_description: "Промпты и подбор команды по выбору пользователя"
+  default_prompt: "Используй $hub-promptwriter, чтобы подготовить или улучшить промпт по моему запросу."
+policy:
+  allow_implicit_invocation: false
